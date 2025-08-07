@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">WFH Keeper</string>
+    <string name="title_home">Dashboard</string>
+    <string name="title_dashboard">Pomodoro Timer</string>
+    <string name="title_notifications">Schedule Events</string>
+    
+    <!-- Pomodoro Timer Strings -->
+    <string name="pomodoro_work">Work</string>
+    <string name="pomodoro_break">Break</string>
+    <string name="pomodoro_start">Start</string>
+    <string name="pomodoro_pause">Pause</string>
+    <string name="pomodoro_resume">Resume</string>
+    <string name="pomodoro_stop">Stop</string>
+    <string name="pomodoro_reset">Reset</string>
+    <string name="work_duration">Work Duration (minutes)</string>
+    <string name="break_duration">Break Duration (minutes)</string>
+    <string name="repetitions">Repetitions</string>
+    <string name="cycle_of">Cycle %1$d of %2$d</string>
+    
+    <!-- Dashboard Strings -->
+    <string name="active_session">Active Pomodoro Session</string>
+    <string name="no_active_session">Ready to start working?</string>
+    <string name="start_default_pomodoro">Start Focus Session</string>
+    <string name="next_event">Next Event</string>
+    <string name="no_upcoming_events">No events scheduled for today.\nYour calendar is clear!</string>
+    <string name="go_to_events">Add Event</string>
+    <string name="remaining_time">Time Remaining</string>
+    
+    <!-- Event Strings -->
+    <string name="add_event">Add Event</string>
+    <string name="edit_event">Edit Event</string>
+    <string name="delete_event">Delete Event</string>
+    <string name="event_title">Event Title</string>
+    <string name="event_description">Description (optional)</string>
+    <string name="event_location">Location (optional)</string>
+    <string name="start_time">Start Time</string>
+    <string name="end_time">End Time</string>
+    <string name="save_event">Save Event</string>
+    <string name="cancel">Cancel</string>
+    <string name="today_events">Today\'s Events</string>
+    <string name="week_events">This Week</string>
+    <string name="no_events_today">No events scheduled for today</string>
+    <string name="no_events_this_week">No events scheduled this week</string>
+    
+    <!-- Notification Strings -->
+    <string name="pomodoro_notification_title">WFH Keeper - Pomodoro Active</string>
+    <string name="pomodoro_notification_work">Focus Time - %1$s remaining</string>
+    <string name="pomodoro_notification_break">Break Time - %1$s remaining</string>
+    <string name="pomodoro_notification_pause">Pause</string>
+    <string name="pomodoro_notification_resume">Resume</string>
+    <string name="pomodoro_notification_stop">Stop</string>
+    <string name="pomodoro_notification_skip">Skip</string>
+    
+    <!-- Phase Completion Notifications -->
+    <string name="work_phase_completed_title">Work Session Complete!</string>
+    <string name="work_phase_completed_message">Great job! Time for a well-deserved break.</string>
+    <string name="break_phase_completed_title">Break Over!</string>
+    <string name="break_phase_completed_message">Refreshed and ready? Let\'s get back to work!</string>
+    
+    <!-- Error Messages -->
+    <string name="error_invalid_title">Please enter a valid title</string>
+    <string name="error_invalid_time">End time must be after start time</string>
+    <string name="error_conflicting_event">This event conflicts with another event</string>
+    <string name="error_loading_events">Error loading events</string>
+    <string name="error_saving_event">Error saving event</string>
+    
+    <!-- Success Messages -->
+    <string name="event_saved">Event saved successfully!</string>
+    <string name="event_deleted">Event deleted</string>
+    <string name="session_completed">Fantastic! You completed your Pomodoro session!</string>
+    
+    <!-- Widget Strings -->
+    <string name="widget_upcoming_event_description">Shows your next upcoming event</string>
+    <string name="widget_day_overview_description">Shows today\'s events overview</string>
+</resources>
